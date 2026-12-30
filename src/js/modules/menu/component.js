@@ -82,7 +82,7 @@ export default {
 			return `${currentGame.failedToday ? '❌' : '✅'} ${game.title}: ${game.last}`
 		})
 
-		const text = `${gameInfo.join('\n')}\n\nPlay at: knack.we-evolve.co.uk\n\n#DailyWordPuzzle #IndieDev`
+		const text = `${gameInfo.join('\n')}\n\nPlay at: https://knack.we-evolve.co.uk\n\n#DailyWordPuzzle #IndieDev`
 
 		if(isMobile() && navigator.share) {
 			try {
